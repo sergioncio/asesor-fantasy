@@ -1,22 +1,55 @@
 <!doctype html>
 <html lang="es">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacidad · Asesor Fantasy</title>
-<style>body{max-width:40rem;margin:2rem auto;padding:0 1rem;font:1.05rem/1.6 system-ui,sans-serif;color:#142030}h1{line-height:1.2}h2{font-size:1.15rem;margin:1.6rem 0 .2rem}p{margin:0}</style>
-<h1>Privacidad de Asesor Fantasy</h1>
-<h2>Tus datos se quedan en tu móvil</h2>
-<p>La app no tiene servidores: no recibimos ni guardamos nada tuyo. No hay anuncios ni herramientas que midan lo que haces.</p>
-<h2>Tu cuenta del juego</h2>
-<p>Entras en la página de LaLiga, y la app nunca ve tu contraseña. Guarda en el móvil, cifrada, la sesión que LaLiga le da y la usa solo para leer tus ligas. Al cerrar sesión se borra.</p>
-<h2>Lo que se guarda</h2>
-<p>Los datos de tus ligas, con los nombres de sus mánagers, y tus ajustes. Están solo en este móvil y en su copia de seguridad, y se borran al borrar la app.</p>
-<h2>Con quién se conecta</h2>
-<p>Con LaLiga, para leer tus ligas, y con la web de Analítica Fantasy, para sus previsiones. A Analítica no se le envía nada de ti ni de tu liga.</p>
-<h2>El asistente</h2>
-<p>Es opcional. Si lo activas, tus preguntas y los datos de tu liga, con los nombres de los mánagers, van directamente a la inteligencia artificial que elijas y con tu propia clave. Antes te pide permiso.</p>
-<h2>Las compras</h2>
-<p>Las gestiona Apple. La app solo sabe si tienes Pro, no tus datos de pago.</p>
-<h2>Contacto</h2>
-<p>sergioncio01@gmail.com</p>
+<title>Asesor Fantasy: a quién fichar, cuánto pujar y tu mejor once</title>
+<meta name="description" content="Mira tu liga fantasy y te dice a quién fichar, cuánto pujar, qué once poner y quién te puede quitar a un jugador. Puedes probarla sin cuenta.">
+<link rel="canonical" href="https://sergioncio.github.io/asesor-fantasy/">
+<link rel="icon" href="img/icono.png">
+<link rel="apple-touch-icon" href="img/icono.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Asesor Fantasy: a quién fichar, cuánto pujar y tu mejor once">
+<meta property="og:description" content="Mira tu liga fantasy y te dice a quién fichar, cuánto pujar, qué once poner y quién te puede quitar a un jugador. Puedes probarla sin cuenta.">
+<meta property="og:url" content="https://sergioncio.github.io/asesor-fantasy/">
+<meta property="og:image" content="https://sergioncio.github.io/asesor-fantasy/img/compartir.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Asesor Fantasy","operatingSystem":"iOS","applicationCategory":"SportsApplication","inLanguage":"es","description":"Mira tu liga fantasy y te dice a quién fichar, cuánto pujar, qué once poner y quién te puede quitar a un jugador. Puedes probarla sin cuenta.","url":"https://sergioncio.github.io/asesor-fantasy/","image":"https://sergioncio.github.io/asesor-fantasy/img/icono.png","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
+<style>@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(img/barlow-condensed-700.woff2) format('woff2')}
+:root{--paper:#e8edf3;--card:#fff;--ink:#142030;--muted:#56627a;--line:#d6dde6;--pitch:#127a4b;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--paper:#070c13;--card:#101925;--ink:#e7eef6;--muted:#9aa7b9;--line:#1d2a3a;--pitch:#34c784}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.06rem/1.6 -apple-system,'Segoe UI',system-ui,sans-serif}
+h1,h2,h3{font-family:'Barlow Condensed','Arial Narrow',sans-serif;line-height:1.08;text-wrap:balance}h1{font-size:clamp(2.5rem,7vw,4.2rem);margin:0 0 1rem}h2{font-size:2rem;margin:0 0 1rem}h3{font-size:1.35rem;margin:0 0 .25rem}
+p{margin:0 0 1rem;max-width:62ch}a{color:var(--pitch)}main,footer{max-width:68rem;margin:auto;padding:0 1.25rem}section{padding:2.5rem 0}
+.top{background:repeating-linear-gradient(90deg,#127a4b 0 7rem,#0f7046 7rem 14rem);color:#fff;overflow:hidden}.top>div{max-width:68rem;margin:auto;padding:3rem 1.25rem 0;display:grid;gap:2rem;grid-template-columns:1fr}
+.top img.icon{width:72px;height:72px;border-radius:17px;box-shadow:0 6px 20px #0004}.top p{font-size:1.2rem}.top .txt{padding-bottom:2rem}.shot{display:block;width:min(320px,80vw);height:auto;margin:auto;border-radius:22px 22px 0 0}
+.get{display:inline-block;background:#fff;color:#0c5c38;font-weight:700;padding:.85rem 1.4rem;border-radius:12px;text-decoration:none}
+@media(min-width:780px){.top>div{grid-template-columns:1.25fr 1fr;align-items:center}.top .txt{padding-bottom:3rem}}
+.two{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr))}.two>div{background:var(--card);border-radius:18px;padding:1.4rem}.two ul{margin:0;padding-left:1.1rem}.two li{margin:.35rem 0}
+.shots{display:flex;gap:1rem;overflow-x:auto;padding-bottom:.5rem}.shots img{width:240px;height:auto;border-radius:16px;flex:none}
+.qa{border-top:1px solid var(--line);padding:1rem 0}.qa p{margin:0}footer{padding:2rem 1.25rem 3rem;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}footer p:first-child a{margin-right:1rem}.page{padding-top:2.5rem}</style>
+</head>
+<body>
+<header class="top"><div>
+<div class="txt"><p><img class="icon" src="img/icono.png" width="72" height="72" alt=""></p>
+<h1>A quién fichar y cuánto pujar en tu liga fantasy</h1>
+<p>Asesor Fantasy mira tu liga y te dice qué te conviene hacer hoy: a quién fichar, a quién vender, qué once poner y quién te puede quitar a un jugador.</p>
+<p><b>Muy pronto en el App Store.</b></p></div>
+<img class="shot" src="img/captura-1.webp" width="640" height="1391" alt="Qué hacer hoy en tu liga">
+</div></header>
+<main>
+<section><h2>Gratis para seguir tu liga, y Pro si quieres que te ayude a decidir</h2>
+<div class="two"><div><h3>Lo que tienes gratis</h3><ul><li>Tu saldo, tu plantilla y tu alineación, de un vistazo</li><li>Las alineaciones probables: quién tiene más opciones de ser titular y cuántos puntos se espera que haga</li><li>El mercado del día y las plantillas y cláusulas de tus rivales</li><li>Los puntos de la jornada mientras se juegan los partidos</li><li>El bote y los retos de tu grupo de amigos</li></ul></div><div><h3>Lo que añade Pro</h3><ul><li>Qué te conviene hacer hoy: a quién fichar y a quién vender</li><li>Cuánto pujar por cada jugador, según lo que se paga en tu liga</li><li>Tu mejor once, y cómo cambiaría con un fichaje</li><li>Cuánto dinero le queda más o menos a cada rival y quién puede pagar tus cláusulas</li><li>Puja, vende, paga cláusulas y guarda tu once sin salir de la app</li></ul></div></div></section>
+<section><h2>Así se ve</h2><div class="shots" tabindex="0" role="region" aria-label="Capturas de la app"><img src="img/captura-2.webp" width="640" height="1391" loading="lazy" alt="Si conviene fichar a un jugador y cuánto pujar por él"><img src="img/captura-3.webp" width="640" height="1391" loading="lazy" alt="Cuánto dinero le queda más o menos a cada rival"><img src="img/captura-4.webp" width="640" height="1391" loading="lazy" alt="Tu alineación recomendada para la jornada"><img src="img/captura-5.webp" width="640" height="1391" loading="lazy" alt="La clasificación de tu liga"></div></section>
+<section><h2>Lo que más se pregunta</h2><div class="qa"><h3>¿Con qué ligas funciona?</h3><p>Con las que juegas con tu cuenta de LaLiga. No sirve para otros juegos de fantasy.</p></div>
+<div class="qa"><h3>¿Puedo probarla sin dar mi cuenta?</h3><p>Sí. La app trae una liga de ejemplo y ahí puedes probarlo todo, también lo de Pro.</p></div>
+<div class="qa"><h3>¿Veis mi contraseña?</h3><p>No. La escribes en la página de LaLiga, no en la app. En tu móvil solo se queda la sesión iniciada, y va cifrada.</p></div>
+<div class="qa"><h3>¿Puede pujar o vender sin que yo lo sepa?</h3><p>No. Antes de hacer nada en tu cuenta te pide que lo confirmes. Si programas una cláusula, la confirmas en ese momento y dices hasta cuánto estás dispuesto a pagar.</p></div><p style="margin-top:1rem"><a href="soporte/">Más preguntas y ayuda</a></p></section>
+</main>
+<footer>
+<p><a href="./">Inicio</a><a href="soporte/">Ayuda</a><a href="privacidad/">Privacidad</a></p>
+<p>App independiente, sin relación con LaLiga ni con Analítica Fantasy. Las previsiones de titulares y puntos son de <a href="https://www.analiticafantasy.com">Analítica Fantasy</a>.</p>
+</footer>
+</body>
 </html>
